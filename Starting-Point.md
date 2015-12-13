@@ -9,7 +9,6 @@ Start with `CONFIG_ARCH_GEN3`
 ---
 
 Kconfig
-
 ```
 ma@deb64:~/xpenology-3.x$ grep -r ARCH_GEN3 `find . -name Kconfig`
 ./drivers/gpio/Kconfig:	depends on GPIOLIB && ARCH_GEN3
@@ -30,3 +29,6 @@ ma@deb64:~/xpenology-3.x$ grep -r ARCH_GEN3 `find . -name Kconfig`
 ./arch/x86/Kconfig:	depends on ARCH_GEN3
 ma@deb64:~/xpenology-3.x$
 ```
+
+## arch/x86/Kconfig
+
