@@ -1,3 +1,9 @@
+# Default Mainline Kernel
+
+Wont boot barcelona
+
+# GEN 3 SOC
+
 Start with `CONFIG_ARCH_GEN3`
 
 ---
